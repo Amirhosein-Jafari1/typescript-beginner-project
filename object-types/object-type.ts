@@ -40,3 +40,30 @@
 
 // user.email = "test@gmail.com"
 // user.id = 321; //error
+
+
+//  INDEX SIGNATURES
+
+// interface SomeObject{
+//     [key:KeyType] : ValueType
+// }
+
+// interface StringDic {
+//     [key: string]: string;
+// }
+
+// const colors: StringDic = {
+//     red: "#ff0000",
+//     green: "#00ff00",
+//     blue: "#0000ff"
+// }
+
+// interface NumericDic{
+//     [index:string]: number
+// }
+
+// const scores:NumericDic = {
+//     "ali":19,
+//     "amir":12,
+//     "reza":8
+// }
