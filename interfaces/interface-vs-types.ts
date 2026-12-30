@@ -53,3 +53,21 @@ const user:User = {
         postCode: "123456789"
     }
 }
+
+// EXTANDING INTERFACES
+
+interface Rectangle {
+    width: number,
+    height: number
+}
+
+interface ColoredRectangle extends Rectangle {
+    color: string,
+    size?: number
+}
+
+const rectangle: ColoredRectangle = {
+    width: 20,
+    height: 15,
+    color: "red"
+}
